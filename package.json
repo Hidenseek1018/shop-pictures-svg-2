@@ -1,0 +1,1 @@
+{"description":"Second pictures service for the merch shop — serves the SVG Silhouette design pictures so the streaming site's deploy stays under Railway's ~500 MB upload cap.","engines":{"node":">=22.5"},"license":"MIT","main":"server.js","name":"shop-pictures-svg-2","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
